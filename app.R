@@ -1272,7 +1272,8 @@ server <- function(input, output, session) {
           ),
             ifelse(
               team_members == "Kamelia Daddi",
-              "Due to illness, I was unable to participate in this assignment.",
+              "When reviewing our R Shiny application, I noticed long loading times and wanted to understand their causes. Analysing the code step by step with the help of AI, I found that the PCA model was rebuilt from all 2,000 images at every launch and that distances were recomputed whenever K changed. I introduced model caching, computed distances for all K at once, and stored catalogue pixels as bytes (approximately 8 MB instead of 65 MB). I also added a Performance tab to measure computation times and a confusion matrix to better understand classification errors. However, since the same 12 photos were used to select K, this analysis remains exploratory.",
+              "AI was most useful to me as a learning tool, but I did not accept its suggestions without questioning them. For example, I examined why ranking shoes by squared distances preserves the same Top 5 and why the new formula for total variance is mathematically equivalent to the original one. I also retained the original random seed to support reproducibility. This experience taught me that computational efficiency should not come at the expense of statistical validity, and that effective programming requires understanding both the mathematics and the tools. It also reinforced the importance of critically evaluating AI-generated solutions rather than simply trusting them.",
               ""
             )
           )
